@@ -1,0 +1,27 @@
+﻿<Window x:Class="WDPA05.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WDPA05"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Menu HorizontalAlignment="Left" Height="24" VerticalAlignment="Top" Width="800">
+            <MenuItem Header="File">
+                <MenuItem Header="Exit" Click="MenuItem_Exit_Click"/>
+            </MenuItem>
+            <MenuItem Header="Help">
+                <MenuItem Header="About" Click="MenuItem_About_Click"/>
+            </MenuItem>
+        </Menu>
+        <Button Name="SubmitBtn" Content="Submit" HorizontalAlignment="Left" Margin="156,255,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.632,0.329" Click="SubmitBtn_Click"/>
+        <Label Content="Type in your unit to convert. Add the measurement at the end as well." HorizontalAlignment="Left" Margin="198,93,0,0" VerticalAlignment="Top"/>
+        <TextBox Name="ClientData" HorizontalAlignment="Left" Margin="116,217,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Label Content="ex: 49 °C" HorizontalAlignment="Left" Margin="338,124,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.972,-1.645"/>
+        <Label Content="Unit to send to server for convert:" HorizontalAlignment="Left" Margin="82,180,0,0" VerticalAlignment="Top" Width="189"/>
+        <Label Content="Server response:" HorizontalAlignment="Left" Margin="366,180,0,0" VerticalAlignment="Top" Width="104"/>
+        <TextBox Name="ConvResults" HorizontalAlignment="Left" Margin="366,217,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="260"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,13 @@
+﻿Installing assembly 'C:\ConversionService\ConversionService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\ConversionService\ConversionService.InstallLog
+   assemblypath = C:\ConversionService\ConversionService.exe
+Installing service convServ...
+Service convServ has been successfully installed.
+Creating EventLog source convServ in log Application...
+Committing assembly 'C:\ConversionService\ConversionService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\ConversionService\ConversionService.InstallLog
+   assemblypath = C:\ConversionService\ConversionService.exe
